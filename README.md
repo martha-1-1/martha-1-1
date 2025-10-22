@@ -1,8 +1,7 @@
 ## Hi there , I'm Martha Wambui 👋
 
-💬 Ask me about 🛠 Backend / APIs: Node.js, Express.js, REST, JWT, GraphQL  
+Backened Developer 
 
- 📚 Other Skills : JavaScript/TypeScript, testing frameworks (Jest / Mocha), Agile workflows
  
 ⚡ I believe in the power of open source. I'm contributing  to several projects and believe in giving back to the developer community.
 
